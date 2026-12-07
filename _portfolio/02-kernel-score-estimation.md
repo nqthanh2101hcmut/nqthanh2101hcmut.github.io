@@ -31,4 +31,4 @@ can the score actually be learned, and what governs the rate?
 *Derivative-Weighted Capacity Bounds for Kernel Score Estimation*,
 NeurIPS 2026 Workshop BeNTo.
 
-**Tools:** RKHS theory, spectral analysis, empirical-process bounds; Python / JAX for numerical checks.
+**Tools:** RKHS theory, spectral analysis, empirical-process bounds; Python for numerical checks.

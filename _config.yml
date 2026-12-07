@@ -3,8 +3,8 @@ site_theme               : "default"
 title                    : "Thanh Nguyen"
 title_separator          : "|"
 name                     : "Thanh Nguyen"
-description              : "Applied mathematics researcher working on the theory and methods of generative models (diffusion, score-based and flow matching models, optimal transport) and on learning under weak or noisy supervision."
-keywords                 : "generative models, diffusion models, score matching, flow matching, kernel score estimation, optimal transport, Schrodinger bridge, density estimation, weak supervision, PU learning, CTC, machine learning, applied mathematics"
+description              : "Applied mathematics researcher working on the theory and methods of generative models (diffusion, score-based and flow matching models, optimal transport) and on robust training of CTC-based recognition models from noisy transcripts."
+keywords                 : "generative models, diffusion models, score matching, flow matching, kernel score estimation, optimal transport, Schrodinger bridge, density estimation, noisy transcripts, unbalanced optimal transport, CTC, machine learning, applied mathematics"
 
 url                      : "https://nqthanh2101hcmut.github.io"
 baseurl                  : ""
@@ -24,7 +24,7 @@ author:
   googlescholar          : "https://scholar.google.com/citations?hl=vi&user=O7yQnSoAAAAJ&view_op=list_works&gmla=AO4B3jsOyabnm9fv9e-vHOtZ3P70wySLc-F3JNBqpn30v_NSTsJXnvRPYuOk-NziCYEgk8m6t10Y8T0V2ppFSyaSnjYnFb-LIEbq086EOfKN"
   github                 : "nqthanh2101hcmut"
   # TODO: fill in the username part only, e.g. "thanh-nguyen-2101"
-  linkedin               :
+  linkedin               : "nqthanh2101math"
   orcid                  :
   arxiv                  :
   semantic               :
@@ -41,6 +41,8 @@ publication_category:
     title: "Journal Articles"
   underreview:
     title: "Manuscripts Under Review"
+  inpreparation:
+    title: "Manuscripts in Preparation"
 
 include:
   - .htaccess

@@ -11,15 +11,16 @@ redirect_from:
 
 <a href="{{ base_path }}/files/CV-Thanh_Nguyen.pdf" class="btn btn--primary">Download CV as PDF</a>
 
-Applied mathematician working on probabilistic machine learning and generative
-modeling, and on robust learning under weak supervision. Currently seeking an **AI
+Applied mathematician working on the theoretical foundations of generative
+models, and on robust training of CTC-based recognition models from noisy
+transcripts. Currently seeking an **AI
 research internship or research scientist / research engineer position**.
 
 Education
 ======
 * **M.Res. in Applied Mathematics**, Ho Chi Minh City University of Technology (HCMUT), VNU-HCM, 2024–2026
-  * GPA: 3.5/4.0 (≈ 8.42/10); ranked 1st in cohort
-  * Thesis: *Optimizing Score Flow Matching for Generative Models Based on Density Estimation* (grade 9.8/10)
+  * GPA: 3.5/4.0 (≈ 8.42/10)
+  * Thesis: *Optimizing Score Flow Matching for Generative Models Based on Density Estimation*
   * Advisor: Dr. Le Xuan Dai
 * **B.Sc. in Mathematics Education** (second degree, part-time), Dalat University, 2024–2026
   * GPA: 3.2/4.0
@@ -28,22 +29,22 @@ Education
 
 Research interests
 ======
-* **Probabilistic machine learning and generative modeling:** theory and algorithms for diffusion models, score and flow matching, and optimal transport
-* **Robust learning under weak supervision:** noisy-label sequence modeling and positive–unlabeled learning for recommendation
+* **Theoretical foundations of generative models:** nonparametric score estimation and optimal transport for diffusion and flow models, with a focus on how estimation and coupling errors propagate through samplers, and on principled methods derived from these foundations
+* **Applied work:** CTC-based models for recognition with noisy transcripts, using optimal transport and its unbalanced variants
 
 Research experience
 ======
-* **AlignBC: Learning from Noisy Transcripts**, Mar 2026 – present
-  * Developed AlignBC, a training-only framework that adds alignment-weighted bounded costs to CTC-family objectives using posterior or unbalanced OT plans, without changing the decoder or inference
-  * Derived closed-form gradient updates and proved a mass–sensitivity factorization; achieved significant WER reductions in 7 of 8 CRNN-based STC/OTC comparisons on IAM and UIT-HWDB under synthetic transcript noise (five seeds; Holm-corrected tests)
+* **P-OTC: Learning from Noisy Transcripts with Priced Wildcard Arcs**, Mar 2026 – present
+  * Developed P-OTC, a training-only extension of OTC that prices the lattice's wildcard arcs per line and per position with an unbalanced optimal transport plan; proved when wildcards become a reward, a bound OTC's recipe exceeds on character vocabularies
+  * Cut WER on UIT-HWDB under synthetic transcript noise from 34.9% to 27.9% (10% noise) and 39.7% to 29.6% (20% noise), beating all five published CTC-family baselines (five seeds, Holm-corrected tests)
 
 * **Capacity-Dependent Theory for Kernel Score Estimation**, Jan 2026 – Aug 2026
   * Introduced a derivative-weighted effective dimension for kernel score estimation, giving rates $\widetilde{O}_P(M^{-(r+1/2)/(2r+1+\alpha)})$ beyond capacity-independent bounds
   * Proved an exact derivative penalty $2/A$ for diagonal and curl-free torus kernels and a matching minimax lower bound, with guarantees holding at every diffusion time
 
-* **Graduate Research Assistant**, Department of Applied Mathematics, HCMUT – VNU-HCM, Oct 2024 – Mar 2026
+* **Graduate Research Assistant**, Department of Applied Mathematics, HCMUT – VNU-HCM, Oct 2024 – Jun 2026
   * Advisor: Dr. Le Xuan Dai
-  * *Generative models* (2025–2026): proposed objectives unifying KL, score and flow matching, and an OT-improved score flow matching objective (2 journal papers, M.Res. thesis)
+  * *Generative models* (2025–2026): proposed objectives unifying KL, score and flow matching, and an OT-improved score flow matching objective (2 domestic journal papers, M.Res. thesis)
   * *Bayesian optimization* (2024–2025): benchmarked Bayesian optimization for hyperparameter search
 
 Publications and manuscripts
@@ -60,9 +61,8 @@ Industry experience
 
 Skills
 ======
-* **Programming:** Python (PyTorch, JAX, NumPy, SciPy, scikit-learn, Matplotlib), R; GPU-parallel training
-* **Mathematical and ML foundations:** probability, mathematical statistics, optimization, ODEs, optimal transport, numerical methods; score/flow matching, kernel methods and generative modelling
-* **Research tools:** Git, Linux/Unix, LaTeX, Jupyter Notebook, manuscript preparation, experiment tracking and visualization
+* **Programming:** Python, PyTorch, Git; GPU-parallel training
+* **Mathematics:** probability, statistics, optimization, ODEs, functional analysis, optimal transport
 * **Languages:** Vietnamese (native), English (professional working proficiency)
 
 Academic programs
@@ -100,5 +100,4 @@ Service
 
 References
 ======
-* **Dr. Le Xuan Dai** — Department of Applied Mathematics, HCMUT – VNU-HCM · ytkadai@hcmut.edu.vn
-* **Assoc. Prof. Dr. Huynh Thi Hong Diem** — Department of Applied Mathematics, HCMUT – VNU-HCM · hthdiem@hcmut.edu.vn
+Available upon request.

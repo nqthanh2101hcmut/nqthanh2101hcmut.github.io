@@ -3,8 +3,8 @@
     "name": "Thanh Nguyen",
     "email": "nqthanh2101.hcmut@gmail.com",
     "phone": "",
-    "website": "https://nqthanh2101hcmut.github.io/personalpage",
-    "summary": "Applied mathematician (M.Res., HCMUT, VNU-HCM) working on probabilistic machine learning and generative modeling (diffusion models, score and flow matching, optimal transport) and on robust learning under weak supervision. Seeking an AI research internship or research scientist role.",
+    "website": "https://nqthanh2101hcmut.github.io",
+    "summary": "Applied mathematician (M.Res., HCMUT, VNU-HCM) working on the theoretical foundations of generative models (nonparametric score estimation and optimal transport for diffusion and flow models) and on robust training of CTC-based recognition models from noisy transcripts. Seeking an AI research internship or research scientist role.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -19,6 +19,11 @@
         "url": "https://scholar.google.com/citations?hl=vi&user=O7yQnSoAAAAJ&view_op=list_works&gmla=AO4B3jsOyabnm9fv9e-vHOtZ3P70wySLc-F3JNBqpn30v_NSTsJXnvRPYuOk-NziCYEgk8m6t10Y8T0V2ppFSyaSnjYnFb-LIEbq086EOfKN"
       },
       {
+        "network": "LinkedIn",
+        "username": "nqthanh2101math",
+        "url": "https://www.linkedin.com/in/nqthanh2101math/"
+      },
+      {
         "network": "GitHub",
         "username": "nqthanh2101hcmut",
         "url": "https://github.com/nqthanh2101hcmut"
@@ -28,14 +33,14 @@
   "work": [
     {
       "company": "Research project (first author)",
-      "position": "AlignBC: Learning from Noisy Transcripts",
+      "position": "P-OTC: Learning from Noisy Transcripts with Priced Wildcard Arcs",
       "website": "",
       "startDate": "2026-03-01",
       "endDate": "",
-      "summary": "Robust CTC training under noisy transcripts; manuscript submitted to IJCAI 2027.",
+      "summary": "Robust CTC-family training under noisy transcripts; manuscript in preparation.",
       "highlights": [
-        "Developed AlignBC, a training-only framework adding alignment-weighted bounded costs to CTC-family objectives using posterior or unbalanced OT plans, without changing the decoder or inference.",
-        "Derived closed-form gradient updates and proved a mass-sensitivity factorization; significant WER reductions in 7 of 8 CRNN-based STC/OTC comparisons on IAM and UIT-HWDB under synthetic transcript noise (five seeds; Holm-corrected tests)."
+        "Developed P-OTC, a training-only extension of OTC that prices the lattice's wildcard arcs per line and per position with an unbalanced optimal transport plan; proved when wildcards become a reward, a bound OTC's recipe exceeds on character vocabularies.",
+        "Cut WER on UIT-HWDB under synthetic transcript noise from 34.9% to 27.9% (10% noise) and 39.7% to 29.6% (20% noise), beating all five published CTC-family baselines (five seeds, Holm-corrected tests)."
       ]
     },
     {
@@ -55,10 +60,10 @@
       "position": "Graduate Research Assistant",
       "website": "https://hcmut.edu.vn",
       "startDate": "2024-10-01",
-      "endDate": "2026-03-01",
+      "endDate": "2026-06-01",
       "summary": "Advisor: Dr. Le Xuan Dai.",
       "highlights": [
-        "Generative models (2025-2026): proposed objectives unifying KL, score and flow matching, and an OT-improved score flow matching objective (2 journal papers, M.Res. thesis).",
+        "Generative models (2025-2026): proposed objectives unifying KL, score and flow matching, and an OT-improved score flow matching objective (2 domestic journal papers, M.Res. thesis).",
         "Bayesian optimization (2024-2025): benchmarked Bayesian optimization for hyperparameter search."
       ]
     },
@@ -84,8 +89,7 @@
       "endDate": "2026",
       "gpa": "3.5/4.0",
       "courses": [
-        "Ranked 1st in cohort",
-        "Thesis: Optimizing Score Flow Matching for Generative Models Based on Density Estimation (grade 9.8/10)",
+        "Thesis: Optimizing Score Flow Matching for Generative Models Based on Density Estimation",
         "Advisor: Dr. Le Xuan Dai"
       ]
     },
@@ -115,39 +119,20 @@
       "keywords": [
         "Python",
         "PyTorch",
-        "JAX",
-        "NumPy",
-        "SciPy",
-        "scikit-learn",
-        "Matplotlib",
-        "R",
+        "Git",
         "GPU parallel training"
       ]
     },
     {
-      "name": "Mathematics & ML",
+      "name": "Mathematics",
       "level": "Advanced",
       "keywords": [
         "Probability",
-        "Mathematical statistics",
+        "Statistics",
         "Optimization",
         "ODEs",
-        "Numerical methods",
-        "Score/flow matching",
-        "Optimal transport",
-        "Generative modeling"
-      ]
-    },
-    {
-      "name": "Research tools",
-      "level": "Advanced",
-      "keywords": [
-        "Git",
-        "Linux/Unix",
-        "LaTeX",
-        "Jupyter",
-        "Experiment tracking",
-        "Visualization"
+        "Functional analysis",
+        "Optimal transport"
       ]
     }
   ],
@@ -163,40 +148,36 @@
   ],
   "interests": [
     {
-      "name": "Probabilistic machine learning and generative modeling",
+      "name": "Theoretical foundations of generative models",
       "keywords": [
-        "Diffusion models",
-        "Score matching",
-        "Flow matching",
+        "Nonparametric score estimation",
         "Optimal transport",
-        "Kernel score estimation"
+        "Diffusion and flow models",
+        "Error propagation through samplers",
+        "Principled methods"
       ]
     },
     {
-      "name": "Robust learning under weak supervision",
+      "name": "Applied work",
       "keywords": [
-        "Noisy-label sequence modeling",
-        "Positive-unlabeled learning for recommendation"
+        "CTC-based recognition with noisy transcripts",
+        "Unbalanced optimal transport"
       ]
     }
   ],
   "references": [
     {
-      "name": "Dr. Le Xuan Dai",
-      "reference": "Department of Applied Mathematics, HCMUT - VNU-HCM. Email: ytkadai@hcmut.edu.vn"
-    },
-    {
-      "name": "Assoc. Prof. Dr. Huynh Thi Hong Diem",
-      "reference": "Department of Applied Mathematics, HCMUT - VNU-HCM. Email: hthdiem@hcmut.edu.vn"
+      "name": "Available upon request",
+      "reference": ""
     }
   ],
   "publications": [
     {
-      "name": "AlignBC: Learning from Noisy Transcripts with Alignment-Weighted Bounded Costs",
-      "publisher": "Submitted to IJCAI 2027",
+      "name": "P-OTC: Pricing the Wildcard Arcs of Omni-Temporal Classification with Unbalanced Optimal Transport",
+      "publisher": "In preparation",
       "releaseDate": "2026",
       "website": "",
-      "summary": "Alignment-weighted bounded costs for CTC-family objectives via posterior or unbalanced OT plans."
+      "summary": "Prices OTC's wildcard arcs per line and per position with an unbalanced optimal transport plan."
     },
     {
       "name": "Derivative-Weighted Capacity Bounds for Kernel Score Estimation",
@@ -303,11 +284,11 @@
   ],
   "portfolio": [
     {
-      "name": "AlignBC: Learning from Noisy Transcripts with Alignment-Weighted Bounded Costs",
+      "name": "P-OTC: Learning from Noisy Transcripts with Priced Wildcard Arcs",
       "category": "research",
       "date": "2026",
-      "url": "/portfolio/01-alignbc-robust-ctc/",
-      "description": "Robust CTC training with unbalanced OT alignment weights."
+      "url": "/portfolio/01-potc-noisy-transcripts/",
+      "description": "Unbalanced-OT pricing of OTC wildcard arcs for noisy transcripts."
     },
     {
       "name": "Capacity-dependent theory for kernel score estimation",

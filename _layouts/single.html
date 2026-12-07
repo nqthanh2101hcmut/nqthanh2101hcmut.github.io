@@ -42,6 +42,8 @@ layout: default
           <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.period }} </p>
         {% elsif page.collection == 'publications' and page.category == 'underreview' %}
           <p><i>{{ page.venue }}</i> — under review; paper not yet available.</p>
+        {% elsif page.collection == 'publications' and page.category == 'inpreparation' %}
+          <p><i>{{ page.venue }}</i>; paper not yet available.</p>
         {% elsif page.venue and page.date %}
           <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.date %}

@@ -1,10 +1,10 @@
 # Thanh Nguyen — academic homepage
 
-Source for <https://nqthanh2101hcmut.github.io/personalpage>, built with
+Source for <https://nqthanh2101hcmut.github.io>, built with
 [Jekyll](https://jekyllrb.com/) on the
 [academicpages](https://github.com/academicpages/academicpages.github.io)
 template and deployed automatically by GitHub Actions
-(`.github/workflows/jekyll.yml`) on every push to `master`/`main`.
+(`.github/workflows/jekyll.yml`) on every push to `main`.
 
 ## Where things live
 
@@ -23,8 +23,7 @@ template and deployed automatically by GitHub Actions
 
 ## To-do after the first deploy
 
-1. Fill in `author.linkedin` (username only) and, if you have one,
-   `author.orcid` in `_config.yml`.
+1. If you have one, fill in `author.orcid` in `_config.yml`.
 2. Replace the placeholder dates in `_publications/*.md` with the real issue
    dates, and add volume/issue/pages to each `citation:` field.
 3. Add `paperurl:` (and optionally `slidesurl:`, `bibtexurl:`) to each
@@ -45,6 +44,6 @@ bundle install
 bundle exec jekyll serve -l -H localhost
 ```
 
-Then open <http://localhost:4000/personalpage>.
+Then open <http://localhost:4000>.
 
 The template is MIT licensed; see `LICENSE`.
